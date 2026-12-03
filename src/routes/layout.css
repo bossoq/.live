@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+/* Dark mode is toggled by the `dark` class (set on <main>), not the OS preference. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@utility no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

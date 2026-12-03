@@ -1,22 +1,21 @@
-# Simple Sveltekit Template
+# bossoq.live
 
-Build a web app with Sveltekit, quickly.
+Source for [bossoq.live](https://bossoq.live), a personal home page.
 
-## Setup
+## Stack
 
-- Clone/fork this repository
-- `yarn` or `npm install`
-- `yarn dev` or `npm run dev`
+- [SvelteKit 3](https://svelte.dev/docs/kit) / [Svelte 5](https://svelte.dev) (runes), built with [Vite](https://vite.dev)
+- [Tailwind CSS 4](https://tailwindcss.com)
+- TypeScript, ESLint (flat config) and Prettier
 
-## What's included
+## Development
 
-- Sveltekit (TypeScript), built with [Vite](https://vitejs.dev)
-- Tailwind.css using [Tailwind](https://tailwindcss.com)
-- [Ko-fi](https://ko-fi.com)
+Requires Node.js 22.17 or newer.
 
-## TODOs
-
-- [x] Responsive design (Mobile first)
-- [x] Linting with ESLint
-- [x] Toggleable Dark Mode
-- [x] Modal view (About/Credits)
+```sh
+yarn          # install
+yarn dev      # start the dev server
+yarn build    # production build
+yarn run check  # type-check (`yarn check` is a Yarn built-in)
+yarn lint     # prettier + eslint
+```

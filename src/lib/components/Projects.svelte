@@ -1,32 +1,39 @@
-<script lang="ts">
-  interface Links {
+<script lang="ts" module>
+  export interface Project {
     name: string
     demo?: string
     github: string
   }
-  export let links: Links[] = []
 </script>
 
-<div class="w-fit sm:w-3/4 h-1/2 sm:h-auto flex flex-col sm:flex-row overflow-auto no-scrollbar">
-  {#each links as { name, demo, github }}
+<script lang="ts">
+  let { links = [] }: { links?: Project[] } = $props()
+</script>
+
+<div class="no-scrollbar flex h-1/2 w-fit flex-col overflow-auto sm:h-auto sm:w-3/4 sm:flex-row">
+  {#each links as { name, demo, github } (name)}
     <div
-      class="shrink-0 flex flex-col mx-0 sm:mx-4 my-2 sm:my-4 justify-center items-center gap-2 border-2 px-8 py-6 rounded-lg border-cyan-700 dark:border-cyan-200"
+      class="mx-0 my-2 flex shrink-0 flex-col items-center justify-center gap-2 rounded-lg border-2 border-cyan-700 px-8 py-6 sm:mx-4 sm:my-4 dark:border-cyan-200"
     >
-      <h3 class="text-base sm:text-xl font-medium text-cyan-800 dark:text-cyan-200">{name}</h3>
+      <h3 class="text-base font-medium text-cyan-800 sm:text-xl dark:text-cyan-200">{name}</h3>
       {#if demo}
         <a
           href={demo}
           target="_blank"
           rel="noreferrer"
-          class="underline text-blue-800 dark:text-blue-200">[Live Demo]</a
+          class="text-blue-800 underline dark:text-blue-200"
         >
+          [Live Demo]
+        </a>
       {/if}
       <a
         href={github}
         target="_blank"
         rel="noreferrer"
-        class="underline text-blue-800 dark:text-blue-200">[GitHub]</a
+        class="text-blue-800 underline dark:text-blue-200"
       >
+        [GitHub]
+      </a>
     </div>
   {/each}
 </div>
