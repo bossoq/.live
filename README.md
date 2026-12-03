@@ -1,5 +1,7 @@
 # bossoq.live
 
+[![CI](https://github.com/bossoq/.live/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/bossoq/.live/actions/workflows/ci.yml)
+
 Source for [bossoq.live](https://bossoq.live), a personal home page.
 
 ## Stack
