@@ -23,7 +23,7 @@
 </script>
 
 <Head {title} {description} {url} {imageUrl} {gtagId} />
-<main class={{ dark: ui.darkTheme }}>
+<main>
   <ThemeSelector {themeIcons} />
   <Menu items={menuItems} />
   {#if ui.modalOpen}

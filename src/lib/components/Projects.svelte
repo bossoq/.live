@@ -1,12 +1,6 @@
-<script lang="ts" module>
-  export interface Project {
-    name: string
-    demo?: string
-    github: string
-  }
-</script>
-
 <script lang="ts">
+  import type { Project } from '#lib/projects.js'
+
   let { links = [] }: { links?: Project[] } = $props()
 </script>
 

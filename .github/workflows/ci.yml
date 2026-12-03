@@ -35,3 +35,9 @@ jobs:
 
       - name: Build
         run: yarn build
+
+      - name: Install Playwright browser
+        run: yarn playwright install --with-deps chromium
+
+      - name: Smoke tests
+        run: yarn test:e2e
