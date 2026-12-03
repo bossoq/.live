@@ -28,18 +28,19 @@ export const projects: Project[] = [
   {
     name: 'Supapanya Tutoring School',
     demo: 'https://supapanya.com',
-    github: 'https://github.com/bossoq/supapanya'
+    github: 'https://github.com/bossoq/supapanya-sveltekit'
   },
   {
-    name: 'Sniffslive Twitch Bot',
-    github: 'https://github.com/Ponny035/SniffsLiveTwitchBot'
+    name: 'ORA Good Cat Workarounds',
+    demo: 'https://goodcat.bossoq.live',
+    github: 'https://github.com/bossoq/ora-goodcat-workaround'
   },
   {
-    name: 'Sniffslive Discord Bot',
-    github: 'https://github.com/bossoq/SniffsbotDiscord'
+    name: 'Streaming Tools',
+    github: 'https://github.com/bossoq/streaming-tools'
   },
   {
-    name: 'Sniffslive Webfeed',
-    github: 'https://github.com/bossoq/SniffsbotWebfeed'
+    name: 'mhi2MQTT',
+    github: 'https://github.com/bossoq/mhi2MQTT'
   }
 ]

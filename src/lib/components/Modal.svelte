@@ -8,7 +8,11 @@
     {
       version: 'v2.0.0',
       summary: 'Under the hood refresh 🛠️',
-      items: ['Upgraded to SvelteKit 3, Svelte 5 and Tailwind CSS 4', 'Theme choice is remembered']
+      items: [
+        'Upgraded to SvelteKit 3, Svelte 5 and Tailwind CSS 4',
+        'Theme choice is remembered',
+        'Updated project list'
+      ]
     },
     {
       version: 'v1.1.0',
