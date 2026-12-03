@@ -1,5 +1,5 @@
 import tailwindcss from '@tailwindcss/vite'
-import adapter from '@sveltejs/adapter-auto'
+import adapter from '@sveltejs/adapter-vercel'
 import { sveltekit } from '@sveltejs/kit/vite'
 import { defineConfig } from 'vite'
 
@@ -12,8 +12,8 @@ export default defineConfig({
         runes: ({ filename }) =>
           filename.split(/[/\\]/).includes('node_modules') ? undefined : true
       },
-      // See https://svelte.dev/docs/kit/adapters to pick a specific adapter for your host.
-      adapter: adapter()
+      // Deployed on Vercel: https://svelte.dev/docs/kit/adapter-vercel
+      adapter: adapter({ runtime: 'nodejs26.x' })
     })
   ]
 })

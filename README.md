@@ -10,7 +10,7 @@ Source for [bossoq.live](https://bossoq.live), a personal home page.
 
 ## Development
 
-Requires Node.js 22.17 or newer.
+Requires Node.js 26 (see `.nvmrc`). Deployed on [Vercel](https://vercel.com) via `@sveltejs/adapter-vercel`.
 
 ```sh
 yarn          # install
